@@ -1,0 +1,33 @@
+name: 每日地震速报
+
+on:
+  schedule:
+    - cron: "7 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: earthquake-daily
+  cancel-in-progress: false
+
+jobs:
+  quake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: 生成昨日速报
+        run: python3 quake.py
+      - name: 提交
+        run: |
+          git config user.name "MiuWaiban"
+          git config user.email "369695185+MiuWaiban@users.noreply.github.com"
+          git add -A .
+          if git commit -m "地震速报 $(TZ=Asia/Shanghai date +%F)"; then
+            for i in 1 2 3; do
+              if git push; then break; fi
+              git pull --rebase origin main
+              sleep 3
+            done
+          fi
