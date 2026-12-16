@@ -124,7 +124,7 @@ def build_page(date_str, day_quakes, src):
         lines.append("🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。\n")
     else:
         lines.append("当日无地震记录（CENC 与 USGS 均无收录）。\n")
-    lines.append(f"数据来源：{src}，每日北京时间 08:07 更新昨日记录。\n")
+    lines.append(f"数据来源：{src}，每日北京时间 07:37 更新昨日记录。\n")
     return "\n".join(lines)
 
 
