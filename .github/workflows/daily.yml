@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: 安装音频合成依赖
+        run: pip install "numpy>=1.26,<3"
       - name: 生成昨日速报
         run: python3 quake.py
       - name: 提交
