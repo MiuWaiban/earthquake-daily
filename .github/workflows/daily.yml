@@ -2,7 +2,7 @@ name: 每日地震速报
 
 on:
   schedule:
-    - cron: "7 0 * * *"
+    - cron: "37 23 * * *"
   workflow_dispatch:
 
 permissions:
