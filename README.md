@@ -5,25 +5,24 @@
 每天北京时间 07:37 自动更新。
 
 <!-- TODAY -->
-## 昨日速报 · 2026-12-15
+## 昨日速报 · 2026-12-16
 
-当日共记录地震 3 次，最大震级 M4.7（02:54，92 km SE of Gul’cha, Kyrgyzstan）。
+当日共记录地震 2 次，最大震级 M3.9（02:54，新疆克孜勒苏州乌恰县）。
 
 | 时间 | 地点 | 震级 | 深度(km) | 坐标 |
 | --- | --- | --- | --- | --- |
-| 02:54:11 | 92 km SE of Gul’cha, Kyrgyzstan | M4.7 🟠 | 10 | [39.69, 74.17](https://www.openstreetmap.org/?mlat=39.69&mlon=74.17#map=8/39.69/74.17) |
-| 12:55:38 | 27 km N of Murghob, Tajikistan | M4.3 🟠 | 143 | [38.41, 73.91](https://www.openstreetmap.org/?mlat=38.41&mlon=73.91#map=8/38.41/73.91) |
-| 10:19:59 | 161 km ESE of Taira, Japan | M4.7 🟠 | 10 | [26.18, 129.68](https://www.openstreetmap.org/?mlat=26.18&mlon=129.68#map=8/26.18/129.68) |
+| 16:13:58 | 新疆阿克苏地区库车市 | M3.2 | 16 | [42.21, 83.66](https://www.openstreetmap.org/?mlat=42.21&mlon=83.66#map=8/42.21/83.66) |
+| 02:54:09 | 新疆克孜勒苏州乌恰县 | M3.9 | 10 | [39.69, 74.04](https://www.openstreetmap.org/?mlat=39.69&mlon=74.04#map=8/39.69/74.04) |
 
 🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。
 
 ## 地震声化
 
-[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-15.wav)
+[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-16.wav)
 
-共 3 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
+共 2 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
 
-数据来源：USGS（CENC 当日无收录记录时复核），每日北京时间 07:37 更新昨日记录。
+数据来源：中国地震台网（CENC），每日北京时间 07:37 更新昨日记录。
 <!-- /TODAY -->
 
 ## 归档
