@@ -5,23 +5,26 @@
 每天北京时间 07:37 自动更新。
 
 <!-- TODAY -->
-## 昨日速报 · 2026-12-23
+## 昨日速报 · 2026-12-24
 
-当日共记录地震 1 次，最大震级 M5.2（01:43，冰岛）。
+当日共记录地震 4 次，最大震级 M5.0（00:23，17 km NNE of Dharamsala, India）。
 
 | 时间 | 地点 | 震级 | 深度(km) | 坐标 |
 | --- | --- | --- | --- | --- |
-| 01:43:33 | 冰岛 | M5.2 🔴 | 10 | [64.65, -17.25](https://www.openstreetmap.org/?mlat=64.65&mlon=-17.25#map=8/64.65/-17.25) |
+| 00:23:53 | 17 km NNE of Dharamsala, India | M5.0 🔴 | 10 | [32.37, 76.39](https://www.openstreetmap.org/?mlat=32.37&mlon=76.39#map=8/32.37/76.39) |
+| 13:23:15 | 15 km NNE of Netrakona, Bangladesh | M4.8 🟠 | 10 | [25.01, 90.78](https://www.openstreetmap.org/?mlat=25.01&mlon=90.78#map=8/25.01/90.78) |
+| 11:29:11 | western Xizang | M4.2 🟠 | 10 | [34.42, 86.72](https://www.openstreetmap.org/?mlat=34.42&mlon=86.72#map=8/34.42/86.72) |
+| 09:55:45 | 9 km WNW of Ōzu, Japan | M4.5 🟠 | 48 | [33.55, 132.46](https://www.openstreetmap.org/?mlat=33.55&mlon=132.46#map=8/33.55/132.46) |
 
 🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。
 
 ## 地震声化
 
-[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-23.wav)
+[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-24.wav)
 
-共 1 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
+共 4 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
 
-数据来源：中国地震台网（CENC），每日北京时间 07:37 更新昨日记录。
+数据来源：USGS（CENC 当日无收录记录时复核），每日北京时间 07:37 更新昨日记录。
 <!-- /TODAY -->
 
 ## 归档
@@ -30,6 +33,8 @@
 
 ### 2026-12
 
+- [2026-12-25](daily/2026/12/2026-12-25.md)
+- [2026-12-24](daily/2026/12/2026-12-24.md)
 - [2026-12-23](daily/2026/12/2026-12-23.md)
 - [2026-12-22](daily/2026/12/2026-12-22.md)
 - [2026-12-21](daily/2026/12/2026-12-21.md)
