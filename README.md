@@ -5,26 +5,24 @@
 每天北京时间 07:37 自动更新。
 
 <!-- TODAY -->
-## 昨日速报 · 2026-12-24
+## 昨日速报 · 2026-12-25
 
-当日共记录地震 4 次，最大震级 M5.0（00:23，17 km NNE of Dharamsala, India）。
+当日共记录地震 2 次，最大震级 M4.5（22:46，74 km E of Kyzyl-Eshme, Kyrgyzstan）。
 
 | 时间 | 地点 | 震级 | 深度(km) | 坐标 |
 | --- | --- | --- | --- | --- |
-| 00:23:53 | 17 km NNE of Dharamsala, India | M5.0 🔴 | 10 | [32.37, 76.39](https://www.openstreetmap.org/?mlat=32.37&mlon=76.39#map=8/32.37/76.39) |
-| 13:23:15 | 15 km NNE of Netrakona, Bangladesh | M4.8 🟠 | 10 | [25.01, 90.78](https://www.openstreetmap.org/?mlat=25.01&mlon=90.78#map=8/25.01/90.78) |
-| 11:29:11 | western Xizang | M4.2 🟠 | 10 | [34.42, 86.72](https://www.openstreetmap.org/?mlat=34.42&mlon=86.72#map=8/34.42/86.72) |
-| 09:55:45 | 9 km WNW of Ōzu, Japan | M4.5 🟠 | 48 | [33.55, 132.46](https://www.openstreetmap.org/?mlat=33.55&mlon=132.46#map=8/33.55/132.46) |
+| 22:46:42 | 74 km E of Kyzyl-Eshme, Kyrgyzstan | M4.5 🟠 | 10 | [39.55, 73.14](https://www.openstreetmap.org/?mlat=39.55&mlon=73.14#map=8/39.55/73.14) |
+| 16:26:37 | 117 km NNW of Hirara, Japan | M4.4 🟠 | 10 | [25.75, 124.76](https://www.openstreetmap.org/?mlat=25.75&mlon=124.76#map=8/25.75/124.76) |
 
 🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。
 
 ## 地震声化
 
-[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-24.wav)
+[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-25.wav)
 
-共 4 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
+共 2 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
 
-数据来源：USGS（CENC 当日无收录记录时复核），每日北京时间 07:37 更新昨日记录。
+数据来源：USGS（CENC 接口暂不可用时回退），每日北京时间 07:37 更新昨日记录。
 <!-- /TODAY -->
 
 ## 归档
