@@ -5,20 +5,20 @@
 每天北京时间 07:37 自动更新。
 
 <!-- TODAY -->
-## 昨日速报 · 2026-12-27
+## 昨日速报 · 2026-12-28
 
-当日共记录地震 2 次，最大震级 M3.3（10:26，云南玉溪市峨山县）。
+当日共记录地震 2 次，最大震级 M5.1（06:11，阿富汗）。
 
 | 时间 | 地点 | 震级 | 深度(km) | 坐标 |
 | --- | --- | --- | --- | --- |
-| 23:54:39 | 四川攀枝花市盐边县 | M3.1 | 9 | [27.07, 101.36](https://www.openstreetmap.org/?mlat=27.07&mlon=101.36#map=8/27.07/101.36) |
-| 10:26:03 | 云南玉溪市峨山县 | M3.3 | 10 | [24.19, 102.39](https://www.openstreetmap.org/?mlat=24.19&mlon=102.39#map=8/24.19/102.39) |
+| 17:39:35 | 西藏那曲市巴青县 | M3.7 | 10 | [32.36, 94.05](https://www.openstreetmap.org/?mlat=32.36&mlon=94.05#map=8/32.36/94.05) |
+| 06:11:39 | 阿富汗 | M5.1 🔴 | 230 | [36.50, 71.30](https://www.openstreetmap.org/?mlat=36.50&mlon=71.30#map=8/36.50/71.30) |
 
 🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。
 
 ## 地震声化
 
-[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-27.wav)
+[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-28.wav)
 
 共 2 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
 
