@@ -5,22 +5,22 @@
 每天北京时间 07:37 自动更新。
 
 <!-- TODAY -->
-## 昨日速报 · 2026-12-29
+## 昨日速报 · 2026-12-30
 
-当日共记录地震 4 次，最大震级 M3.8（13:54，新疆阿克苏地区乌什县）。
+当日共记录地震 4 次，最大震级 M6.0（21:08，阿根廷）。
 
 | 时间 | 地点 | 震级 | 深度(km) | 坐标 |
 | --- | --- | --- | --- | --- |
-| 13:54:20 | 新疆阿克苏地区乌什县 | M3.8 | 14 | [41.53, 79.18](https://www.openstreetmap.org/?mlat=41.53&mlon=79.18#map=8/41.53/79.18) |
-| 13:18:13 | 云南临沧市耿马县 | M3.3 | 8 | [23.50, 99.45](https://www.openstreetmap.org/?mlat=23.50&mlon=99.45#map=8/23.50/99.45) |
-| 11:32:41 | 西藏那曲市巴青县 | M3.1 | 10 | [32.46, 93.99](https://www.openstreetmap.org/?mlat=32.46&mlon=93.99#map=8/32.46/93.99) |
-| 10:54:27 | 青海玉树州杂多县 | M3.3 | 10 | [32.52, 93.95](https://www.openstreetmap.org/?mlat=32.52&mlon=93.95#map=8/32.52/93.95) |
+| 21:08:41 | 阿根廷 | M6.0 🔴 | 200 | [-24.05, -66.90](https://www.openstreetmap.org/?mlat=-24.05&mlon=-66.90#map=8/-24.05/-66.90) |
+| 18:16:12 | 上海奉贤区 | M2.0 | 10 | [30.90, 121.56](https://www.openstreetmap.org/?mlat=30.90&mlon=121.56#map=8/30.90/121.56) |
+| 08:42:33 | 云南大理州巍山县 | M3.1 | 8 | [25.35, 100.19](https://www.openstreetmap.org/?mlat=25.35&mlon=100.19#map=8/25.35/100.19) |
+| 02:38:58 | 西藏那曲市巴青县 | M3.6 | 10 | [32.33, 93.85](https://www.openstreetmap.org/?mlat=32.33&mlon=93.85#map=8/32.33/93.85) |
 
 🔴 为 M5.0 以上，🟠 为 M4.0–4.9。坐标链接为 OpenStreetMap 定位。
 
 ## 地震声化
 
-[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-29.wav)
+[收听当日地震声化音频（WAV）](https://github.com/MiuWaiban/earthquake-daily/raw/main/audio/2026-12-30.wav)
 
 共 4 起地震依次发声：震级越高音越高、拖得越长，震源越深音色越柔和，间隔按真实时间压缩。
 
